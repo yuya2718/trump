@@ -1,6 +1,6 @@
 {
-  "_card-table-graphics-CWaoVoSL.js": {
-    "file": "assets/card-table-graphics-CWaoVoSL.js",
+  "_card-table-graphics-5zGl9Aya.js": {
+    "file": "assets/card-table-graphics-5zGl9Aya.js",
     "name": "card-table-graphics",
     "isDynamicEntry": true,
     "imports": [
@@ -16,12 +16,12 @@
     "file": "assets/firestore-data-DHACa8in.js",
     "name": "firestore-data"
   },
-  "_graphics-defaults-B6xH-CZI.js": {
-    "file": "assets/graphics-defaults-B6xH-CZI.js",
+  "_graphics-defaults-BqL2ohmE.js": {
+    "file": "assets/graphics-defaults-BqL2ohmE.js",
     "name": "graphics-defaults",
     "imports": [
       "index.html",
-      "_card-table-graphics-CWaoVoSL.js"
+      "_card-table-graphics-5zGl9Aya.js"
     ],
     "css": [
       "assets/graphics-defaults-jcRKRO1_.css"
@@ -31,38 +31,38 @@
     "file": "assets/graphics-defaults-jcRKRO1_.css",
     "src": "_graphics-defaults-jcRKRO1_.css"
   },
-  "_offline-session-Ctb1ULtn.js": {
-    "file": "assets/offline-session-Ctb1ULtn.js",
+  "_offline-session-D4HDTH6F.js": {
+    "file": "assets/offline-session-D4HDTH6F.js",
     "name": "offline-session",
     "imports": [
       "index.html"
     ]
   },
-  "_simple-view-C7HCcAF1.js": {
-    "file": "assets/simple-view-C7HCcAF1.js",
+  "_simple-view-B55kqrI1.js": {
+    "file": "assets/simple-view-B55kqrI1.js",
     "name": "simple-view",
     "imports": [
-      "_graphics-defaults-B6xH-CZI.js",
-      "_card-table-graphics-CWaoVoSL.js",
+      "_graphics-defaults-BqL2ohmE.js",
+      "_card-table-graphics-5zGl9Aya.js",
       "index.html"
     ]
   },
-  "_view-Dn9ilFtA.js": {
-    "file": "assets/view-Dn9ilFtA.js",
+  "_view-D29eU5_f.js": {
+    "file": "assets/view-D29eU5_f.js",
     "name": "view",
     "imports": [
-      "_graphics-defaults-B6xH-CZI.js",
-      "_card-table-graphics-CWaoVoSL.js",
+      "_graphics-defaults-BqL2ohmE.js",
+      "_card-table-graphics-5zGl9Aya.js",
       "index.html"
     ]
   },
   "index.html": {
-    "file": "assets/index-Fv2gfa-i.js",
+    "file": "assets/index-DUG0pTn0.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_card-table-graphics-CWaoVoSL.js",
+      "_card-table-graphics-5zGl9Aya.js",
       "src/controller/online-connection.ts",
       "src/games/poker/online-session.ts",
       "src/games/poker/simple-session.ts",
@@ -75,7 +75,7 @@
     ]
   },
   "src/controller/online-connection.ts": {
-    "file": "assets/online-connection-hOkD2IW1.js",
+    "file": "assets/online-connection-Bhfil5BT.js",
     "name": "online-connection",
     "src": "src/controller/online-connection.ts",
     "isDynamicEntry": true,
@@ -89,7 +89,7 @@
     ]
   },
   "src/firebase/online-match.ts": {
-    "file": "assets/online-match-DFC9TCsg.js",
+    "file": "assets/online-match-B9dLCOGr.js",
     "name": "online-match",
     "src": "src/firebase/online-match.ts",
     "isDynamicEntry": true,
@@ -100,7 +100,7 @@
     ]
   },
   "src/games/daifugo/online-adapter.ts": {
-    "file": "assets/online-adapter-7uMRsCpo.js",
+    "file": "assets/online-adapter-4C4Ttief.js",
     "name": "online-adapter",
     "src": "src/games/daifugo/online-adapter.ts",
     "isDynamicEntry": true,
@@ -110,7 +110,7 @@
     ]
   },
   "src/games/poker/online-session.ts": {
-    "file": "assets/online-session-CAwwnDMk.js",
+    "file": "assets/online-session-Cq3yrCQk.js",
     "name": "online-session",
     "src": "src/games/poker/online-session.ts",
     "isDynamicEntry": true,
@@ -118,37 +118,37 @@
       "_config-Dxj95l3H.js",
       "src/firebase/online-match.ts",
       "index.html",
-      "_graphics-defaults-B6xH-CZI.js",
-      "_simple-view-C7HCcAF1.js",
-      "_view-Dn9ilFtA.js",
+      "_graphics-defaults-BqL2ohmE.js",
+      "_simple-view-B55kqrI1.js",
+      "_view-D29eU5_f.js",
       "_firestore-data-DHACa8in.js",
-      "_card-table-graphics-CWaoVoSL.js"
+      "_card-table-graphics-5zGl9Aya.js"
     ]
   },
   "src/games/poker/session.ts": {
-    "file": "assets/session-hD1UzbXm.js",
+    "file": "assets/session-B58XypVM.js",
     "name": "session",
     "src": "src/games/poker/session.ts",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_offline-session-Ctb1ULtn.js",
-      "_view-Dn9ilFtA.js",
-      "_graphics-defaults-B6xH-CZI.js",
-      "_card-table-graphics-CWaoVoSL.js"
+      "_offline-session-D4HDTH6F.js",
+      "_view-D29eU5_f.js",
+      "_graphics-defaults-BqL2ohmE.js",
+      "_card-table-graphics-5zGl9Aya.js"
     ]
   },
   "src/games/poker/simple-session.ts": {
-    "file": "assets/simple-session-B7N4jDnw.js",
+    "file": "assets/simple-session-Bp6SupNs.js",
     "name": "simple-session",
     "src": "src/games/poker/simple-session.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_offline-session-Ctb1ULtn.js",
+      "_offline-session-D4HDTH6F.js",
       "index.html",
-      "_simple-view-C7HCcAF1.js",
-      "_graphics-defaults-B6xH-CZI.js",
-      "_card-table-graphics-CWaoVoSL.js"
+      "_simple-view-B55kqrI1.js",
+      "_graphics-defaults-BqL2ohmE.js",
+      "_card-table-graphics-5zGl9Aya.js"
     ]
   }
 }
